@@ -7,12 +7,15 @@ Daca obiectul iese din cadru, informatiile dispar de pe ecran. Cand revine in ca
 
 
 Cum functioneaza pe scurt
-Proiectul e impartit in 4 fisiere, fiecare cu o singura responsabilitate:
+Proiectul e impartit in 4 fisiere.
 
-MainActivity.kt — punctul de intrare. Cere permisiuni, porneste camera si conecteaza toate modulele intre ele. Trimite atingerile ecranului catre analizator si actualizeaza interfata cu rezultatele primite.
-ObjectDetectionAnalyzer.kt — analizeaza fiecare cadru video folosind ML Kit. Cand utilizatorul atinge un obiect, il blocheaza prin tracking ID si il urmareste. Calculeaza distanta estimata si pozitia obiectului pe ecran (Stanga / Centru / Dreapta).
+MainActivity.kt — cere permisiuni, porneste camera si conecteaza toate modulele intre ele. Trimite atingerile ecranului catre analizator si actualizeaza interfata cu rezultatele primite.
+
+ObjectDetectionAnalyzer.kt — analizeaza fiecare cadru video folosind ML Kit. Cand utilizatorul atinge un obiect, il blocheaza prin tracking ID si il urmareste. Calculeaza distanta estimata si pozitia obiectului pe ecran.
+
 OrientationSensor.kt — citeste orientarea fizica a telefonului prin senzorul de rotatie si o transforma in trei unghiuri: Pitch, Roll, Yaw.
-OverlayView.kt — un strat transparent desenat peste camera, pe care apare chenarul verde in jurul obiectului urmarit.
+
+OverlayView.kt — chenarul verde in jurul obiectului urmarit.
 
 
 Cum se scoate chenarul verde?
